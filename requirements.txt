@@ -1,0 +1,10 @@
+fastapi
+pillow
+psutil
+python-multipart
+scikit-learn
+torch
+torchvision
+tqdm
+transformers
+uvicorn
